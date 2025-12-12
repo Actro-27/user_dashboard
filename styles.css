@@ -1,0 +1,3 @@
+.card { border: 0; }
+.table > :not(caption) > * > * { vertical-align: middle; }
+#toastArea .alert { margin-bottom: 0; }
